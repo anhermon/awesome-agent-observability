@@ -147,6 +147,7 @@ Telemetry, usage, and cost analysis for CLI coding agents such as Claude Code, C
 - [Agent-Causality](https://github.com/Psionic-labs/Agent-Causality) - Records LangGraph and OpenCode agent runs as event graphs with declared causal parents, so a failing event can be sliced to the earlier events it structurally depends on and agent state rebuilt at any event with a SHA-256 state hash, and decisions recorded through its Python SDK can be replayed with changed inputs to test which ones flip the outcome; AGPL-3.0.
 - [Traigent](https://github.com/Traigent/Traigent) - Python SDK that runs model and parameter configurations of an agent on your eval dataset and reports accuracy, and cost where it can be measured, for each configuration; AGPL-3.0 or a separate commercial license (dual-licensed).
 - [punchtape](https://github.com/neurophant/punchtape) - Runs the declared checks against a coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass.
+- [agent-runtime-integrity-bench](https://github.com/tonydzi/agent-runtime-integrity-bench) - Breaks the four session-memory backends of the openai-agents SDK on purpose (redelivered batches, 200 concurrent appends, close and write-after-close races) and reports pass or fail per check as dated JSON, offline and without an API key; MIT.
 
 ## Agent and harness benchmarks
 
