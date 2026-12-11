@@ -12,3 +12,5 @@ Setup used for every run:
 The first batch of files is from the evals-scope expansion (PR #41). The follow-up later the same day added `recipes.md`, `tau2-bench.md`, `mcp-atlas.md`, and `bfcl.md`.
 
 The 2026-11-16 scope pass (issue #47) added `pyrit.md` and `purplellama.md`, run the same way with local models or no model.
+
+The 2026-12-11 pass added `traigent.md`, `punchtape.md` and `agent-runtime-integrity-bench.md` for the three newest entries. These were run on a different box (Linux x86_64, no Docker, no Ollama) with no model at all: each tool was exercised against a deterministic subject, and each file names its own setup.
