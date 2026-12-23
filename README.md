@@ -91,7 +91,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 | Noveum Trace     | Apache-2.0 SDK; hosted backend        | Not documented         | Not documented | Not documented         | Not documented |
 | Agnost AI        | Closed; MIT SDKs                      | Enterprise plan        | Yes            | Yes                    | Yes            |
 | traceroot        | Apache-2.0, open-core (`ee/`)         | Yes                    | Yes            | Yes                    | Yes            |
-| MemTrace         | MIT                                   | Yes                    | Yes            | Not documented         | Yes            |
+| MemTrace         | MIT                                   | Yes                    | Yes            | Yes                    | Yes            |
 
 - [Langfuse](https://github.com/langfuse/langfuse) - Self-hostable tracing, prompt management, datasets, and evals; ingests OTel as well as its own SDKs; open-core, MIT outside the `ee/` directories.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Trace viewer and eval workbench that runs locally in a notebook or as a server; source-available under the Elastic License 2.0.
