@@ -91,6 +91,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 | Noveum Trace     | Apache-2.0 SDK; hosted backend        | Not documented         | Not documented | Not documented         | Not documented |
 | Agnost AI        | Closed; MIT SDKs                      | Enterprise plan        | Yes            | Yes                    | Yes            |
 | traceroot        | Apache-2.0, open-core (`ee/`)         | Yes                    | Yes            | Yes                    | Yes            |
+| MemTrace         | MIT                                   | Yes                    | Yes            | Not documented         | Yes            |
 
 - [Langfuse](https://github.com/langfuse/langfuse) - Self-hostable tracing, prompt management, datasets, and evals; ingests OTel as well as its own SDKs; open-core, MIT outside the `ee/` directories.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Trace viewer and eval workbench that runs locally in a notebook or as a server; source-available under the Elastic License 2.0.
@@ -108,6 +109,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 - [Agnost AI](https://docs.agnost.ai/online-evals) - Hosted platform that has an LLM judge each finished agent conversation against plain-English rules, labels user intent, and sends Slack or email alerts that can open a fix pull request; ingests OpenTelemetry, the Python and TypeScript conversation SDKs are MIT, the backend is hosted and closed source.
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Self-hostable platform that stores agent traces from OpenTelemetry or its own SDKs, has an LLM judge check finished traces against plain-English detectors, and records dataset eval runs with code and LLM scorers; open-core, Apache-2.0 outside the `ee/` directories.
 - [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Python SDK that verifies the payload hash and signature of an issued LLM measurement record through the hosted NeoMundi backend; the SDK is Apache-2.0, the backend is hosted and metered.
+- [MemTrace](https://github.com/martia-es/memtrace) - Self-hosted OpenTelemetry tracing for AI agents that masks PII at ingestion and scopes access by organization and experiment with RBAC.
 
 ## Trace backends
 
