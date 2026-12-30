@@ -173,6 +173,7 @@ Harnesses that run an agent, or a whole CLI coding agent, on tasks in a sandbox 
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - ETH Zurich benchmark and framework for tool-using agents against prompt injection, with task suites and attack and defense pipelines that report utility and attack success.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Live-web benchmark for evaluating browser and computer-use agents on about 280 everyday tasks, with request interception and recorded execution evidence.
 - [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) - Benchmark harness that runs LLM agents on 128 executable digital-workspace tasks in Docker or E2B sandboxes under six edge-cloud collaboration strategies and scores task success, cloud cost, edge compute, and privacy exposure; MIT.
+- [AI Workflow Benchmark](https://github.com/xmpuspus/ai-workflow-benchmark) - Summarizes saved coding agent results by task and reports pass and failure counts without calling a model.
 
 ## Skill evaluation
 
