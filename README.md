@@ -158,6 +158,7 @@ Telemetry, usage, and cost analysis for CLI coding agents such as Claude Code, C
 - [punchtape](https://github.com/neurophant/punchtape) - Runs the declared checks against a coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass.
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Checks tool use in recorded TypeScript agent runs and reports failures to CI.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded OpenTelemetry agent traces in pytest and CI, covering tool calls, approvals and reply claims, with no LLM judge.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) - TypeScript library that runs models against an answer key a person confirms and compares their accuracy, must-pass misses, speed, and cost.
 
 ## Agent and harness benchmarks
 
