@@ -110,6 +110,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Self-hostable platform that stores agent traces from OpenTelemetry or its own SDKs, has an LLM judge check finished traces against plain-English detectors, and records dataset eval runs with code and LLM scorers; open-core, Apache-2.0 outside the `ee/` directories.
 - [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Python SDK that verifies the payload hash and signature of an issued LLM measurement record through the hosted NeoMundi backend; the SDK is Apache-2.0, the backend is hosted and metered.
 - [MemTrace](https://github.com/martia-es/memtrace) - Self-hosted OpenTelemetry tracing for AI agents that masks PII at ingestion and scopes access by organization and experiment with RBAC.
+- [axonpush](https://docs.axonpush.xyz) - Hosted platform that stores the traces, logs, and errors of AI agents sent over OTLP and lets coding agents search them through a remote MCP server; the [SDKs](https://github.com/axonpush/sdks) are MIT, the backend is closed and self-hosting needs a licence.
 
 ## Trace backends
 
