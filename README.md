@@ -196,6 +196,7 @@ Tools that check whether an Agent Skill is loaded when it should be and whether 
 - [Presidio](https://github.com/data-privacy-stack/presidio) - PII detection, redaction, and anonymisation for text and images; useful for scrubbing traces before export.
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Security scanner for MCP servers, agents, and skills, formerly Invariant Labs' `mcp-scan`; `inspect` lists what a config exposes locally, while `scan` needs a Snyk token and calls Snyk's hosted API.
 - [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scans MCP servers' tools, prompts, resources, and instructions for poisoning and exfiltration patterns using YARA rules, optional LLM and behavioural analyzers, and a Cisco API analyzer; Apache-2.0.
+- [DrDebits](https://github.com/ryanduguid/DrDebits) - Checks Australian tax, compliance and advisory AI drafts against an output contract, fact grounding, verbatim quote membership and APES 110, TPB Code and AML/CTF guardrails, and exports 153 behaviour-evaluation samples to Inspect JSONL; Apache-2.0.
 
 ## Gateways and proxies
 
